@@ -1,0 +1,21 @@
+{
+ "corpus": "ch/st-gallen/weesen/acts",
+ "path": "switzerland/st-gallen/weesen/acts",
+ "acts": 65,
+ "future_branch": "zukunft",
+ "publisher": "Gemeinde Weesen, SRS (weesen.tlex.ch)",
+ "name": "Weesen (city)",
+ "code": "CH-SG-WEESEN",
+ "language": "de",
+ "coverage": "65 acts, 66 dated versions from 1987-08-10 to 2026-10-01",
+ "history": "in-force",
+ "history_from": "1987-08-10",
+ "record_to": "2026-11-01",
+ "checked_on": "2026-11-01",
+ "record_note": "Publisher: Gemeinde Weesen, SRS (weesen.tlex.ch).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+  "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
+ }
+}
