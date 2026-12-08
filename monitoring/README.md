@@ -6,18 +6,19 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Weesen: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-07 06:14 UTC, Weesen: Systematische Sammlung (weesen.tlex.ch): 18 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 0 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-08 06:16 UTC, Weesen: Systematische Sammlung (weesen.tlex.ch): 18 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Weesen: Systematische Sammlung (weesen.tlex.ch)](https://weesen.tlex.ch/) | `<act>/` | täglich | 2026-12-07 06:14 UTC | keine Änderung | beobachtet |
+| [Weesen: Systematische Sammlung (weesen.tlex.ch)](https://weesen.tlex.ch/) | `<act>/` | täglich | 2026-12-08 06:16 UTC | keine Änderung | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-08 06:15](checks/2026-12.md#ch-lexwork-weesen-city-20261208t061553z) | lexwork-weesen-city | 18 | 0 | 0 | 0 | 0 (0) | keine Änderung | — |
 | [2026-12-07 06:13](checks/2026-12.md#ch-lexwork-weesen-city-20261207t061356z) | lexwork-weesen-city | 18 | 0 | 0 | 0 | 0 (0) | keine Änderung | — |
 | [2026-12-06 06:19](checks/2026-12.md#ch-lexwork-weesen-city-20261206t061943z) | lexwork-weesen-city | 18 | 0 | 0 | 0 | 0 (0) | keine Änderung | — |
 | [2026-12-05 06:09](checks/2026-12.md#ch-lexwork-weesen-city-20261205t060957z) | lexwork-weesen-city | 18 | 0 | 0 | 0 | 0 (0) | keine Änderung | — |
