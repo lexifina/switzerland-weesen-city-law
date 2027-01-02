@@ -6,7 +6,7 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Weesen: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-29 15:07 UTC, Weesen: Systematische Sammlung (weesen.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2027-01-02 15:07 UTC, Weesen: Systematische Sammlung (weesen.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
@@ -18,6 +18,24 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2027-01-02 15:07](checks/2027-01.md#ch-lexwork-weesen-city-20270102t150730z) | lexwork-weesen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 14:07](checks/2027-01.md#ch-lexwork-weesen-city-20270102t140751z) | lexwork-weesen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 13:07](checks/2027-01.md#ch-lexwork-weesen-city-20270102t130712z) | lexwork-weesen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 12:09](checks/2027-01.md#ch-lexwork-weesen-city-20270102t120912z) | lexwork-weesen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 11:06](checks/2027-01.md#ch-lexwork-weesen-city-20270102t110643z) | lexwork-weesen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 10:06](checks/2027-01.md#ch-lexwork-weesen-city-20270102t100648z) | lexwork-weesen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 08:08](checks/2027-01.md#ch-lexwork-weesen-city-20270102t080805z) | lexwork-weesen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 05:00](checks/2027-01.md#ch-lexwork-weesen-city-20270102t050048z) | lexwork-weesen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 14:08](checks/2027-01.md#ch-lexwork-weesen-city-20270101t140841z) | lexwork-weesen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 13:07](checks/2027-01.md#ch-lexwork-weesen-city-20270101t130751z) | lexwork-weesen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 12:07](checks/2027-01.md#ch-lexwork-weesen-city-20270101t120732z) | lexwork-weesen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 11:07](checks/2027-01.md#ch-lexwork-weesen-city-20270101t110728z) | lexwork-weesen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 10:07](checks/2027-01.md#ch-lexwork-weesen-city-20270101t100730z) | lexwork-weesen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 09:07](checks/2027-01.md#ch-lexwork-weesen-city-20270101t090738z) | lexwork-weesen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 08:07](checks/2027-01.md#ch-lexwork-weesen-city-20270101t080733z) | lexwork-weesen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 05:19](checks/2027-01.md#ch-lexwork-weesen-city-20270101t051953z) | lexwork-weesen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-31 11:10](checks/2026-12.md#ch-lexwork-weesen-city-20261231t111006z) | lexwork-weesen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-31 05:17](checks/2026-12.md#ch-lexwork-weesen-city-20261231t051728z) | lexwork-weesen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-29 15:07](checks/2026-12.md#ch-lexwork-weesen-city-20261229t150717z) | lexwork-weesen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-29 14:07](checks/2026-12.md#ch-lexwork-weesen-city-20261229t140725z) | lexwork-weesen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-29 13:07](checks/2026-12.md#ch-lexwork-weesen-city-20261229t130722z) | lexwork-weesen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
@@ -126,10 +144,6 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 | [2026-12-06 06:19](checks/2026-12.md#ch-lexwork-weesen-city-20261206t061943z) | lexwork-weesen-city | 18 | 0 | 0 | 0 | 0 (0) | keine Änderung | — |
 | [2026-12-05 06:09](checks/2026-12.md#ch-lexwork-weesen-city-20261205t060957z) | lexwork-weesen-city | 18 | 0 | 0 | 0 | 0 (0) | keine Änderung | — |
 | [2026-12-04 06:15](checks/2026-12.md#ch-lexwork-weesen-city-20261204t061549z) | lexwork-weesen-city | 18 | 0 | 0 | 0 | 0 (0) | keine Änderung | — |
-| [2026-12-03 06:11](checks/2026-12.md#ch-lexwork-weesen-city-20261203t061152z) | lexwork-weesen-city | 18 | 0 | 0 | 0 | 0 (0) | keine Änderung | — |
-| [2026-12-02 06:22](checks/2026-12.md#ch-lexwork-weesen-city-20261202t062204z) | lexwork-weesen-city | 18 | 0 | 0 | 0 | 0 (0) | keine Änderung | — |
-| [2026-12-01 06:47](checks/2026-12.md#ch-lexwork-weesen-city-20261201t064751z) | lexwork-weesen-city | 18 | 0 | 0 | 0 | 0 (0) | keine Änderung | — |
-| [2026-11-30 06:43](checks/2026-11.md#ch-lexwork-weesen-city-20261130t064350z) | lexwork-weesen-city | 18 | 0 | 0 | 0 | 0 (0) | keine Änderung | — |
 
 ## Selbst prüfen
 
